@@ -12,7 +12,7 @@ public class InventoryClientStub {
                 .willReturn(aResponse()
                         .withStatus(200)
                         .withHeader("Content-Type", "application/json")
-                        .withBody("false")
+                        .withBody("true")
                 ));
     }
 

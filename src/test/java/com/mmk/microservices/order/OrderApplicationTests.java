@@ -48,7 +48,8 @@ class OrderApplicationTests {
                 {
                     "skuCode": "iphone15",
                     "price": 77.95,
-                    "quantity": 4
+                    "quantity": 4,
+                    "email": "manojam79@yahoo.com"
                 }
                 """;
 
